@@ -1,0 +1,11 @@
+{
+  "copilot_bin": "copilot",
+  "model": "",
+  "effort": "high",
+  "timeout_min": 40,
+  "idle_min": 10,
+  "max_credits": 300,
+  "work_root": "",
+  "max_copy_mb": 200,
+  "exclude": [".git", "node_modules", "__pycache__", "*.bak*", "*.pyc", ".venv", "dist", "build"]
+}
